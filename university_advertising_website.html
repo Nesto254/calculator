@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Future Heights University</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f5f7fa}
+header{background:#003366;color:white;padding:60px 20px;text-align:center}
+nav{background:#0055aa;color:white;padding:10px;text-align:center}
+nav a{color:white;margin:0 15px;text-decoration:none}
+section{padding:30px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.gallery img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+.card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+footer{background:#003366;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>Future Heights University</h1>
+<p>Empowering Innovation, Leadership, and Global Excellence</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#programs">Programs</a>
+<a href="#gallery">Campus Life</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<div class="card">
+<h2>About Our University</h2>
+<p>Future Heights University offers world-class education, modern facilities, international partnerships, and a vibrant student experience.</p>
+</div>
+</section>
+
+<section id="programs">
+<div class="card">
+<h2>Programs</h2>
+<ul>
+<li>Computer Science</li>
+<li>Business Administration</li>
+<li>Engineering</li>
+<li>Medicine & Health Sciences</li>
+<li>Education</li>
+<li>Law</li>
+<li>Arts & Humanities</li>
+</ul>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Campus Gallery (120 Photos)</h2>
+<div class="gallery" id="galleryGrid"></div>
+</section>
+
+<section id="contact">
+<div class="card">
+<h2>Admissions</h2>
+<p>Email: admissions@futureheightsuniversity.edu</p>
+<p>Phone: +254 700 000 000</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Future Heights University</p>
+</footer>
+
+<script>
+const gallery = document.getElementById('galleryGrid');
+for(let i=1;i<=120;i++){
+  const img=document.createElement('img');
+  img.src=`https://picsum.photos/seed/university${i}/600/400`;
+  img.alt=`University Photo ${i}`;
+  gallery.appendChild(img);
+}
+</script>
+</body>
+</html>
