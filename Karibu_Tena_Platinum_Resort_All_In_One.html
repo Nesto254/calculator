@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karibu Tena Platinum Resort</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;scroll-behavior:smooth}
+body{background:#0d1117;color:#fff}
+nav{position:fixed;top:0;width:100%;padding:15px 6%;display:flex;justify-content:space-between;background:rgba(0,0,0,.85);z-index:1000}
+nav a{color:#fff;text-decoration:none;margin-left:15px}
+.logo{color:#d4af37;font-size:30px;font-weight:800}
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background-size:cover;background-position:center;transition:1s}
+.hero-content h1{font-size:4.5rem}
+.btn{display:inline-block;background:#d4af37;color:#000;padding:14px 28px;border-radius:30px;text-decoration:none;margin-top:15px;font-weight:700}
+section{padding:90px 6%}
+h2{text-align:center;color:#d4af37;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#161b22;border-radius:16px;overflow:hidden}
+.card img,.gallery img{width:100%;height:220px;object-fit:cover}
+.card div{padding:15px}
+.gallery img{border-radius:12px}
+.counter{text-align:center;background:#161b22;padding:25px;border-radius:15px}
+.counter span{font-size:2rem;color:#d4af37;font-weight:800}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+input,select,textarea{padding:12px;border:none;border-radius:8px}
+button{padding:12px;border:none;border-radius:8px;background:#d4af37;font-weight:700}
+.pricebox{background:#161b22;padding:20px;border-radius:12px;margin-top:15px}
+iframe{width:100%;height:350px;border:0;border-radius:15px}
+.toggle{cursor:pointer}
+footer{text-align:center;padding:30px;background:#000}
+.light{background:#f5f5f5;color:#222}
+.light .card,.light .counter,.light .pricebox{background:#fff;color:#222}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">Karibu Tena</div>
+<div>
+<a href="#rooms">Rooms</a><a href="#menu">Dining</a><a href="#gallery">Gallery</a>
+<a href="#booking">Booking</a>
+<a class="toggle" onclick="toggleMode()">🌓</a>
+</div>
+</nav>
+
+<header class="hero" id="hero">
+<div class="hero-content">
+<h1>Karibu Tena Platinum Resort</h1>
+<p>Luxury • Spa • Fine Dining • Weddings • Conferences</p>
+<a href="#booking" class="btn">Reserve Now</a>
+</div>
+</header>
+
+<section>
+<h2>Resort Statistics</h2>
+<div class="grid">
+<div class="counter"><span id="c1">0</span><p>Luxury Rooms</p></div>
+<div class="counter"><span id="c2">0</span><p>Happy Guests</p></div>
+<div class="counter"><span id="c3">0</span><p>Events Hosted</p></div>
+<div class="counter"><span id="c4">0</span><p>5-Star Rating</p></div>
+</div>
+</section>
+
+<section id="rooms">
+<h2>Luxury Rooms</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427"><div><h3>Deluxe Room</h3><p>$120/night</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a"><div><h3>Executive Suite</h3><p>$250/night</p></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461"><div><h3>Presidential Suite</h3><p>$500/night</p></div></div>
+</div>
+</section>
+
+<section id="menu">
+<h2>Restaurant & Bar</h2>
+    <div class="grid">
+    <div class="card"><img src="https://images.unsplash.com/photo-1544025162-d76694265947"><div>Nyama Choma</div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1596797038530-2c107229654b"><div>Swahili Pilau</div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523b"><div>Samaki wa Kupaka</div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950"><div>Mshikaki</div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84"><div>Chicken Biryani</div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1626132647523-66f5bf380027"><div>Viazi Karai</div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df"><div>Samosa</div></div>
+    <div class="card"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641"><div>Fresh Seafood Platter</div></div>
+    </div>
+</section>
+
+<section>
+<h2>Spa • Pool • Fitness • Events</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&h=400&fit=crop"><div><h3>💆 Luxury Spa</h3></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd"><div><h3>🏊 Infinity Pool</h3></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48"><div><h3>🏋 Fitness Centre</h3></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3"><div><h3>💍 Weddings & Conferences</h3></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2"><div><h3>🛁 Jacuzzi Suite</h3></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7"><div><h3>🧘 Yoga Deck</h3></div></div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="grid gallery">
+<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb">
+<img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa">
+<img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+<img src="https://images.unsplash.com/photo-1571896349842-33c89424de2">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+</div>
+</section>
+
+<section id="booking">
+<h2>Booking & Price Calculator</h2>
+<form>
+<input id="name" type="text" placeholder="Full Name" required>
+<input id="email" type="email" placeholder="Email Address" required>
+<input id="phone" type="tel" placeholder="Phone Number">
+<input id="checkin" type="date" required>
+<input id="checkout" type="date" required>
+<input id="nights" type="number" placeholder="Nights" value="1" min="1">
+<select id="room">
+<option value="120">Deluxe Room - $120/night</option>
+<option value="250">Executive Suite - $250/night</option>
+<option value="500">Presidential Suite - $500/night</option>
+</select>
+<select id="guests">
+<option value="1">1 Guest</option>
+<option value="2" selected>2 Guests</option>
+<option value="3">3 Guests</option>
+<option value="4">4 Guests</option>
+</select>
+<label style="color:#d4af37;grid-column:1/-1;margin-top:5px">Extras:</label>
+<select id="extras">
+<option value="0">None</option>
+<option value="30">Breakfast - $30/night</option>
+<option value="50">Half Board - $50/night</option>
+<option value="80">Full Board - $80/night</option>
+</select>
+<textarea id="requests" placeholder="Special Requests..." rows="2" style="grid-column:1/-1"></textarea>
+<button type="button" onclick="calc()">Calculate Total</button>
+</form>
+<div class="pricebox" id="total">
+<strong>Booking Summary</strong><br>
+Room: $0<br>
+Extras: $0<br>
+<hr style="border-color:#d4af37;margin:5px 0">
+<strong id="grand">Total: $0</strong>
+</div>
+</section>
+
+<section>
+<h2>Find Us</h2>
+<iframe src="https://maps.google.com/maps?q=Nairobi&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<footer>
+<h3>Karibu Tena Platinum Resort</h3>
+<p>Nairobi, Kenya | WhatsApp Booking Available</p>
+</footer>
+
+<script>
+const images=[
+'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80',
+'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1600&q=80',
+'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1600&q=80'
+];
+let i=0;
+function slide(){document.getElementById('hero').style.backgroundImage=`linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.6)),url(${images[i]})`;i=(i+1)%images.length}
+slide();setInterval(slide,4000);
+
+function calc(){
+let nights=+document.getElementById('nights').value||1;
+let room=+document.getElementById('room').value;
+let extra=+document.getElementById('extras').value;
+let roomTotal=nights*room;
+let extraTotal=nights*extra;
+let grand=roomTotal+extraTotal;
+document.querySelector('#total').innerHTML=
+'<strong>Booking Summary</strong><br>'+
+'Room: $'+roomTotal+'<br>'+
+'Extras: $'+extraTotal+'<br>'+
+'<hr style="border-color:#d4af37;margin:5px 0">'+
+'<strong>Total: $'+grand+'</strong>';
+}
+
+function animate(id,target){
+let c=0;let step=Math.max(1,Math.ceil(target/100));
+let t=setInterval(()=>{c+=step;if(c>=target){c=target;clearInterval(t)}document.getElementById(id).innerText=c},20);
+}
+animate('c1',500); animate('c2',50000); animate('c3',1200); document.getElementById('c4').innerText='5★';
+
+function toggleMode(){document.body.classList.toggle('light');}
+</script>
+</body>
+</html>
